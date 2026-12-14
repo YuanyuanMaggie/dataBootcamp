@@ -1,0 +1,4 @@
+{'run': 1, 'phase': 'anon_first_write', 'size_mib': 64, 'page_bytes': 4096, 'wall_ms': 36.085, 'user_ms': 1.13, 'sys_ms': 35.128, 'minor': 16384, 'major': 0, 'rss_delta_kib': 65536, 'proc_read_bytes': 0, 'checksum': 16384}
+{'run': 1, 'phase': 'anon_repeat_write', 'size_mib': 64, 'page_bytes': 4096, 'wall_ms': 1.218, 'user_ms': 1.101, 'sys_ms': 0.15, 'minor': 0, 'major': 0, 'rss_delta_kib': 0, 'proc_read_bytes': 0, 'checksum': 16384}
+{'run': 1, 'phase': 'file_first_read', 'size_mib': 64, 'page_bytes': 4096, 'wall_ms': 4.485, 'user_ms': 2.904, 'sys_ms': 1.686, 'minor': 1024, 'major': 0, 'rss_delta_kib': 65536, 'proc_read_bytes': 0, 'checksum': 1064960}
+{'run': 1, 'phase': 'file_repeat_read', 'size_mib': 64, 'page_bytes': 4096, 'wall_ms': 2.149, 'user_ms': 2.178, 'sys_ms': 0.0, 'minor': 0, 'major': 0, 'rss_delta_kib': 0, 'proc_read_bytes': 0, 'checksum': 1064960}

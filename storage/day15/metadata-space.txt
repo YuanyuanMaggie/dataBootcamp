@@ -1,0 +1,5 @@
+8.1M	metadata-test/many-1
+8.1M	metadata-test/one-1
+8.0M	metadata-test/many-1
+8.0M	metadata-test/one-1
+6147

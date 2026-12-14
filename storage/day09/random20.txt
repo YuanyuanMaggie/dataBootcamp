@@ -1,0 +1,11 @@
+BEFORE updates {'host_logical_page_writes': 20, 'nand_page_programs': 20, 'gc_copied_pages': 0, 'gc_read_pages': 0, 'erase_operations': 0, 'WAF': 1.0, 'max_work_units': 1}
+Block 0: V13 V02 V14 x08
+Block 1: V08 --- --- ---
+Block 2: x05 V05 x12 V15
+Block 3: V06 V12 V03 V09
+Block 4: x07 V01 V11 x08
+Block 5: x03 V04 V00 V16
+Block 6: V18 x02 V10 V07
+Block 7: V17 V19 --- ---
+AFTER updates {'host_logical_page_writes': 60, 'nand_page_programs': 81, 'gc_copied_pages': 21, 'gc_read_pages': 21, 'erase_operations': 14, 'WAF': 1.35, 'max_work_units': 10}
+Saved /home/yy/dataBootcamp/storage/day09/ftl_events.csv

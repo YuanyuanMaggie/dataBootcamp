@@ -1,0 +1,140 @@
+Results directory: /home/yy/dataBootcamp/storage/day16/run-GxV84E
+2026-12-11T15:47:18+00:00 START burst 1
+{
+  "mode": "burst",
+  "file": "/home/yy/dataBootcamp/storage/day16/run-GxV84E/burst-1.bin",
+  "size_mib": 512,
+  "block_bytes": 1048576,
+  "start_epoch": 1797004038.3691094,
+  "end_epoch": 1797004039.000645,
+  "wall_s": 0.6315323679591529,
+  "user_s": 0.009681999999999996,
+  "sys_s": 0.621265,
+  "throughput_mib_s": 810.7264583358866,
+  "p50_write_ms": 0.7472300203517079,
+  "p99_write_ms": 8.491524029523134,
+  "max_write_ms": 35.44197394512594,
+  "wchar_delta": 536870912,
+  "write_bytes_delta": 536870912,
+  "dirty_before_kib": 88,
+  "dirty_after_kib": 450620,
+  "writeback_before_kib": 0,
+  "writeback_after_kib": 0
+}
+2026-12-11T15:47:19+00:00 OBSERVE burst 1
+2026-12-11T15:48:04+00:00 START paced 1
+{
+  "mode": "paced",
+  "file": "/home/yy/dataBootcamp/storage/day16/run-GxV84E/paced-1.bin",
+  "size_mib": 512,
+  "block_bytes": 1048576,
+  "start_epoch": 1797004084.088767,
+  "end_epoch": 1797004100.070842,
+  "wall_s": 15.98205481399782,
+  "user_s": 0.070429,
+  "sys_s": 3.6406069999999997,
+  "throughput_mib_s": 32.03593067091516,
+  "p50_write_ms": 4.429084016010165,
+  "p99_write_ms": 41.29139002179727,
+  "max_write_ms": 305.4324240074493,
+  "wchar_delta": 536870912,
+  "write_bytes_delta": 536870912,
+  "dirty_before_kib": 88,
+  "dirty_after_kib": 438152,
+  "writeback_before_kib": 0,
+  "writeback_after_kib": 0
+}
+2026-12-11T15:48:20+00:00 OBSERVE paced 1
+2026-12-11T15:49:05+00:00 START paced 2
+{
+  "mode": "paced",
+  "file": "/home/yy/dataBootcamp/storage/day16/run-GxV84E/paced-2.bin",
+  "size_mib": 512,
+  "block_bytes": 1048576,
+  "start_epoch": 1797004145.249716,
+  "end_epoch": 1797004161.2267003,
+  "wall_s": 15.976958975021262,
+  "user_s": 0.046655,
+  "sys_s": 3.719601,
+  "throughput_mib_s": 32.046148506763544,
+  "p50_write_ms": 6.65999500779435,
+  "p99_write_ms": 24.578017997555435,
+  "max_write_ms": 35.3709309711121,
+  "wchar_delta": 536870912,
+  "write_bytes_delta": 536870912,
+  "dirty_before_kib": 32,
+  "dirty_after_kib": 442236,
+  "writeback_before_kib": 0,
+  "writeback_after_kib": 0
+}
+2026-12-11T15:49:21+00:00 OBSERVE paced 2
+2026-12-11T15:50:06+00:00 START burst 2
+{
+  "mode": "burst",
+  "file": "/home/yy/dataBootcamp/storage/day16/run-GxV84E/burst-2.bin",
+  "size_mib": 512,
+  "block_bytes": 1048576,
+  "start_epoch": 1797004206.3854945,
+  "end_epoch": 1797004208.5969205,
+  "wall_s": 2.2114246959681623,
+  "user_s": 0.002695000000000003,
+  "sys_s": 2.208528,
+  "throughput_mib_s": 231.52495354396243,
+  "p50_write_ms": 3.539221012033522,
+  "p99_write_ms": 14.231587992981076,
+  "max_write_ms": 20.642708986997604,
+  "wchar_delta": 536870912,
+  "write_bytes_delta": 536870912,
+  "dirty_before_kib": 252,
+  "dirty_after_kib": 426236,
+  "writeback_before_kib": 0,
+  "writeback_after_kib": 148
+}
+2026-12-11T15:50:08+00:00 OBSERVE burst 2
+2026-12-11T15:50:53+00:00 START burst 3
+{
+  "mode": "burst",
+  "file": "/home/yy/dataBootcamp/storage/day16/run-GxV84E/burst-3.bin",
+  "size_mib": 512,
+  "block_bytes": 1048576,
+  "start_epoch": 1797004253.784294,
+  "end_epoch": 1797004255.9401522,
+  "wall_s": 2.1558565430459566,
+  "user_s": 0.0,
+  "sys_s": 2.1554629999999997,
+  "throughput_mib_s": 237.4926113017742,
+  "p50_write_ms": 3.306390019133687,
+  "p99_write_ms": 17.27393496548757,
+  "max_write_ms": 35.22535599768162,
+  "wchar_delta": 536870912,
+  "write_bytes_delta": 536870912,
+  "dirty_before_kib": 24,
+  "dirty_after_kib": 442324,
+  "writeback_before_kib": 0,
+  "writeback_after_kib": 0
+}
+2026-12-11T15:50:55+00:00 OBSERVE burst 3
+2026-12-11T15:51:40+00:00 START paced 3
+{
+  "mode": "paced",
+  "file": "/home/yy/dataBootcamp/storage/day16/run-GxV84E/paced-3.bin",
+  "size_mib": 512,
+  "block_bytes": 1048576,
+  "start_epoch": 1797004301.046175,
+  "end_epoch": 1797004317.0244696,
+  "wall_s": 15.978277784015518,
+  "user_s": 0.03881299999999999,
+  "sys_s": 3.803001,
+  "throughput_mib_s": 32.043503493987245,
+  "p50_write_ms": 6.527862045913935,
+  "p99_write_ms": 27.22713100956753,
+  "max_write_ms": 43.98785799276084,
+  "wchar_delta": 536870912,
+  "write_bytes_delta": 536870912,
+  "dirty_before_kib": 12,
+  "dirty_after_kib": 425872,
+  "writeback_before_kib": 0,
+  "writeback_after_kib": 0
+}
+2026-12-11T15:51:57+00:00 OBSERVE paced 3
+Finished: /home/yy/dataBootcamp/storage/day16/run-GxV84E

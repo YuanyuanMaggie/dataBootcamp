@@ -1,0 +1,3 @@
+rep=1, size_mib=512.0, wall_s=0.2758, throughput=1856.6 MiB/s, read_bytes=0
+rep=2, size_mib=512.0, wall_s=0.0244, throughput=20961.8 MiB/s, read_bytes=0
+rep=3, size_mib=512.0, wall_s=0.0241, throughput=21249.0 MiB/s, read_bytes=0

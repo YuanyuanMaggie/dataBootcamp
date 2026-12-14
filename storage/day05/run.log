@@ -1,0 +1,24 @@
+python=3.12.3 implementation=CPython kernel=6.8.0-149-generic arch=aarch64 vcpus=4
+tasks=12 workers=4 loops=1000000 wait_ms=120 reps=3; per-job arrivals are simultaneous for latency accounting
+rep=1 cpu /process: wall=   379.60 ms rate=   31.61/s p50=  272.88 ms user_cpu= 1336.38 ms
+rep=1 wait/process: wall=   461.76 ms rate=   25.99/s p50=  289.71 ms user_cpu=  332.31 ms
+rep=1 cpu /serial : wall=   992.66 ms rate=   12.09/s p50=  545.16 ms user_cpu=  992.54 ms
+rep=1 cpu /thread : wall=   992.29 ms rate=   12.09/s p50=  612.89 ms user_cpu=  984.45 ms
+rep=1 wait/thread : wall=   370.58 ms rate=   32.38/s p50=  247.26 ms user_cpu=    2.27 ms
+rep=1 wait/serial : wall=  1469.95 ms rate=    8.16/s p50=  798.43 ms user_cpu=    0.00 ms
+rep=1 wait/asyncio: wall=   379.25 ms rate=   31.64/s p50=  252.65 ms user_cpu=    6.23 ms
+rep=2 wait/asyncio: wall=   368.99 ms rate=   32.52/s p50=  243.33 ms user_cpu=    2.67 ms
+rep=2 cpu /thread : wall=  1038.94 ms rate=   11.55/s p50=  706.14 ms user_cpu= 1038.27 ms
+rep=2 cpu /serial : wall=   972.72 ms rate=   12.34/s p50=  525.59 ms user_cpu=  972.58 ms
+rep=2 cpu /process: wall=   332.58 ms rate=   36.08/s p50=  227.41 ms user_cpu= 1278.81 ms
+rep=2 wait/serial : wall=  1459.80 ms rate=    8.22/s p50=  794.97 ms user_cpu=    1.12 ms
+rep=2 wait/process: wall=   486.05 ms rate=   24.69/s p50=  317.99 ms user_cpu=  394.42 ms
+rep=2 wait/thread : wall=   364.91 ms rate=   32.88/s p50=  241.86 ms user_cpu=    0.00 ms
+rep=3 wait/serial : wall=  1465.34 ms rate=    8.19/s p50=  794.54 ms user_cpu=    0.38 ms
+rep=3 wait/asyncio: wall=   372.37 ms rate=   32.23/s p50=  246.28 ms user_cpu=    2.73 ms
+rep=3 wait/process: wall=   518.11 ms rate=   23.16/s p50=  342.85 ms user_cpu=  487.74 ms
+rep=3 cpu /process: wall=   333.70 ms rate=   35.96/s p50=  227.38 ms user_cpu= 1268.69 ms
+rep=3 cpu /thread : wall=  1003.10 ms rate=   11.96/s p50=  636.41 ms user_cpu=  997.43 ms
+rep=3 cpu /serial : wall=   976.89 ms rate=   12.28/s p50=  532.53 ms user_cpu=  976.88 ms
+rep=3 wait/thread : wall=   369.50 ms rate=   32.48/s p50=  246.81 ms user_cpu=    3.52 ms
+Saved 21 rows to concurrency.csv

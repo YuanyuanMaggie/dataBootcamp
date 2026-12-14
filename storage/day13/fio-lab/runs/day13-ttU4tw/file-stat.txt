@@ -1,0 +1,9 @@
+  File: /home/yy/dataBootcamp/storage/day13/fio-lab/runs/day13-ttU4tw/benchmark.bin
+  Size: 1073741824	Blocks: 2097160    IO Block: 4096   regular file
+Device: 252,0	Inode: 2102926     Links: 1
+Access: (0644/-rw-r--r--)  Uid: ( 1000/      yy)   Gid: ( 1000/      yy)
+Access: 2026-12-08 15:24:53.159082490 +0000
+Modify: 2026-12-08 15:24:55.011028659 +0000
+Change: 2026-12-08 15:24:55.011028659 +0000
+ Birth: 2026-12-08 15:24:53.159082490 +0000
+1.1G	/home/yy/dataBootcamp/storage/day13/fio-lab/runs/day13-ttU4tw/benchmark.bin

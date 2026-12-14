@@ -1,0 +1,33 @@
+=== Initial ===
+fd1 fd = 3 inode = 2116533 offset = 0
+fd2 fd = 4 inode = 2116533 offset = 0
+fd3 fd = 5 inode = 2116533 offset = 0
+
+=== Read 5 bytes from fd1 ===
+b'ABCDE'
+fd1 fd = 3 inode = 2116533 offset = 5
+fd2 fd = 4 inode = 2116533 offset = 0
+fd3 fd = 5 inode = 2116533 offset = 5
+
+=== Read 3 bytes from fd3 ===
+b'FGH'
+fd1 fd = 3 inode = 2116533 offset = 8
+fd2 fd = 4 inode = 2116533 offset = 0
+fd3 fd = 5 inode = 2116533 offset = 8
+
+=== Read 2 bytes from fd2 ===
+b'AB'
+fd1 fd = 3 inode = 2116533 offset = 8
+fd2 fd = 4 inode = 2116533 offset = 2
+fd3 fd = 5 inode = 2116533 offset = 8
+
+=== Seek fd1 to byte 10 ===
+fd1 fd = 3 inode = 2116533 offset = 10
+fd2 fd = 4 inode = 2116533 offset = 2
+fd3 fd = 5 inode = 2116533 offset = 10
+
+=== pread at offset 20 ===
+b'UVW'
+fd1 fd = 3 inode = 2116533 offset = 10
+fd2 fd = 4 inode = 2116533 offset = 2
+fd3 fd = 5 inode = 2116533 offset = 10

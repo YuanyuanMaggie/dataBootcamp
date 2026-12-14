@@ -1,0 +1,36 @@
+create many
+  wall_ms: 70.440
+  user_ms: 14.688
+  sys_ms: 55.761
+  ops_per_sec: 29074.255
+  mib_per_sec: 113.571
+create one
+  wall_ms: 13.024
+  user_ms: 0.399
+  sys_ms: 11.848
+  ops_per_sec: 76.780
+  mib_per_sec: 614.237
+stat many
+  wall_ms: 2.427
+  user_ms: 0.837
+  sys_ms: 1.594
+  ops_per_sec: 843674.667
+  mib_per_sec: 0.000
+stat one
+  wall_ms: 0.010
+  user_ms: 0.004
+  sys_ms: 0.009
+  ops_per_sec: 96777.091
+  mib_per_sec: 0.000
+read many
+  wall_ms: 6.186
+  user_ms: 2.197
+  sys_ms: 3.501
+  ops_per_sec: 331058.118
+  mib_per_sec: 1293.196
+read one
+  wall_ms: 1.695
+  user_ms: 0.119
+  sys_ms: 1.302
+  ops_per_sec: 1208164.795
+  mib_per_sec: 4719.394

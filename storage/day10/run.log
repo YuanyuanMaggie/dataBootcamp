@@ -1,0 +1,6 @@
+{'trial': 1, 'mode': 'evict_attempt', 'app_bytes': 1073741824, 'read_calls': 1024, 'rchar_delta': 1073741926, 'proc_read_bytes': 1073741824, 'wall_s': 2.267997, 'user_s': 0.031921, 'sys_s': 2.182331, 'app_MiBps': 451.5}
+{'trial': 1, 'mode': 'warm', 'app_bytes': 1073741824, 'read_calls': 1024, 'rchar_delta': 1073741935, 'proc_read_bytes': 0, 'wall_s': 0.717489, 'user_s': 0.002494, 'sys_s': 0.714806, 'app_MiBps': 1427.2}
+{'trial': 2, 'mode': 'evict_attempt', 'app_bytes': 1073741824, 'read_calls': 1024, 'rchar_delta': 1073741935, 'proc_read_bytes': 1073741824, 'wall_s': 0.503372, 'user_s': 0.000173, 'sys_s': 0.45637, 'app_MiBps': 2034.28}
+{'trial': 2, 'mode': 'warm', 'app_bytes': 1073741824, 'read_calls': 1024, 'rchar_delta': 1073741935, 'proc_read_bytes': 0, 'wall_s': 0.079639, 'user_s': 0.002081, 'sys_s': 0.077569, 'app_MiBps': 12858.07}
+{'trial': 3, 'mode': 'evict_attempt', 'app_bytes': 1073741824, 'read_calls': 1024, 'rchar_delta': 1073741935, 'proc_read_bytes': 1073741824, 'wall_s': 0.387849, 'user_s': 0.008241, 'sys_s': 0.362541, 'app_MiBps': 2640.2}
+{'trial': 3, 'mode': 'warm', 'app_bytes': 1073741824, 'read_calls': 1024, 'rchar_delta': 1073741935, 'proc_read_bytes': 0, 'wall_s': 0.117777, 'user_s': 0.001719, 'sys_s': 0.116072, 'app_MiBps': 8694.41}

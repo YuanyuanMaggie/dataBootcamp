@@ -1,0 +1,5 @@
+Before unlink: os.stat_result(st_mode=33204, st_ino=2116528, st_dev=64512, st_nlink=1, st_uid=1000, st_gid=1000, st_size=13, st_atime=1796914643, st_mtime=1796914643, st_ctime=1796914643)
+Path exists: False
+Link count: 0
+Data from open FD: b'Hello Storage'
+FD target: /home/yy/dataBootcamp/storage/day15/lab-b/open-file.txt (deleted)

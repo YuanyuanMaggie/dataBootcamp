@@ -1,0 +1,9 @@
+  File: /home/yy/dataBootcamp/storage/day12/fio-lab/results/seq-2l06RA/testfile.bin
+  Size: 1073741824	Blocks: 2097160    IO Block: 4096   regular file
+Device: 252,0	Inode: 2098151     Links: 1
+Access: (0644/-rw-r--r--)  Uid: ( 1000/      yy)   Gid: ( 1000/      yy)
+Access: 2026-12-07 18:31:47.868567181 +0000
+Modify: 2026-12-07 18:31:49.361534160 +0000
+Change: 2026-12-07 18:31:49.361534160 +0000
+ Birth: 2026-12-07 18:31:47.868567181 +0000
+1.1G	/home/yy/dataBootcamp/storage/day12/fio-lab/results/seq-2l06RA/testfile.bin

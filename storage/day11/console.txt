@@ -1,0 +1,13 @@
+CREATED /home/yy/dataBootcamp/storage/day11/day11_testdata/buffered.bin (536870912 bytes; fsync done)
+CREATED /home/yy/dataBootcamp/storage/day11/day11_testdata/direct.bin (536870912 bytes; fsync done)
+round1_buffered_hint: ok; wall_ms=416.256; proc_read_bytes=536870912; device_read_bytes=536870912
+round1_buffered_warm: ok; wall_ms=54.72; proc_read_bytes=0; device_read_bytes=0
+round1_direct: ok; wall_ms=219.896; proc_read_bytes=536870912; device_read_bytes=536870912
+round2_buffered_hint: ok; wall_ms=190.445; proc_read_bytes=536870912; device_read_bytes=536870912
+round2_buffered_warm: ok; wall_ms=45.747; proc_read_bytes=0; device_read_bytes=0
+round2_direct: ok; wall_ms=143.34; proc_read_bytes=536870912; device_read_bytes=536870912
+round3_buffered_hint: ok; wall_ms=158.434; proc_read_bytes=536870912; device_read_bytes=536870912
+round3_buffered_warm: ok; wall_ms=50.301; proc_read_bytes=0; device_read_bytes=0
+round3_direct: ok; wall_ms=145.717; proc_read_bytes=536870912; device_read_bytes=536870912
+RAW OUTPUT: /home/yy/dataBootcamp/storage/day11/io-modes-results.csv
+CAUTION: read_bytes is guest storage-layer accounting; vda includes VM device traffic; neither proves physical NAND I/O.

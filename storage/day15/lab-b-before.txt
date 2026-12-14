@@ -1,0 +1,31 @@
+total 8
+2112063 -rw-rw-r-- 2 yy yy 14 Dec 10 14:54 hard.txt
+2112063 -rw-rw-r-- 2 yy yy 14 Dec 10 14:54 original.txt
+2112149 lrwxrwxrwx 1 yy yy 12 Dec 10 14:54 soft.txt -> original.txt
+  File: original.txt
+  Size: 14        	Blocks: 8          IO Block: 4096   regular file
+Device: 252,0	Inode: 2112063     Links: 2
+Access: (0664/-rw-rw-r--)  Uid: ( 1000/      yy)   Gid: ( 1000/      yy)
+Access: 2026-12-10 14:54:26.773315079 +0000
+Modify: 2026-12-10 14:54:26.773315079 +0000
+Change: 2026-12-10 14:54:26.775314851 +0000
+ Birth: 2026-12-10 14:54:26.773315079 +0000
+  File: hard.txt
+  Size: 14        	Blocks: 8          IO Block: 4096   regular file
+Device: 252,0	Inode: 2112063     Links: 2
+Access: (0664/-rw-rw-r--)  Uid: ( 1000/      yy)   Gid: ( 1000/      yy)
+Access: 2026-12-10 14:54:26.773315079 +0000
+Modify: 2026-12-10 14:54:26.773315079 +0000
+Change: 2026-12-10 14:54:26.775314851 +0000
+ Birth: 2026-12-10 14:54:26.773315079 +0000
+  File: soft.txt -> original.txt
+  Size: 12        	Blocks: 0          IO Block: 4096   symbolic link
+Device: 252,0	Inode: 2112149     Links: 1
+Access: (0777/lrwxrwxrwx)  Uid: ( 1000/      yy)   Gid: ( 1000/      yy)
+Access: 2026-12-10 14:54:26.785313712 +0000
+Modify: 2026-12-10 14:54:26.777314623 +0000
+Change: 2026-12-10 14:54:26.777314623 +0000
+ Birth: 2026-12-10 14:54:26.777314623 +0000
+Hello Storage
+Hello Storage
+Hello Storage

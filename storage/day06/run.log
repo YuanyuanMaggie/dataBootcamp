@@ -1,0 +1,38 @@
+Python 3.12.3, platform Linux-6.8.0-149-generic-aarch64-with-glibc2.39
+Theoretical capacity: 40.0 req/s; simulated wait only
+unbounded      λ=20 run=1 complete=100 reject=  0 queue_max=  1 p99=  108.0ms Q99=    1.6ms
+unbounded      λ=20 run=2 complete=100 reject=  0 queue_max=  1 p99=  104.7ms Q99=    0.6ms
+unbounded      λ=20 run=3 complete=100 reject=  0 queue_max=  1 p99=  105.1ms Q99=    0.7ms
+bounded_reject λ=20 run=1 complete=100 reject=  0 queue_max=  1 p99=  104.9ms Q99=    0.4ms
+bounded_reject λ=20 run=2 complete=100 reject=  0 queue_max=  0 p99=  107.4ms Q99=    0.6ms
+bounded_reject λ=20 run=3 complete=100 reject=  0 queue_max=  1 p99=  105.0ms Q99=    0.6ms
+unbounded      λ=60 run=1 complete=300 reject=  0 queue_max=104 p99= 2699.3ms Q99= 2597.4ms
+unbounded      λ=60 run=2 complete=300 reject=  0 queue_max=104 p99= 2738.2ms Q99= 2637.1ms
+unbounded      λ=60 run=3 complete=300 reject=  0 queue_max=103 p99= 2714.5ms Q99= 2611.3ms
+bounded_reject λ=60 run=1 complete=204 reject= 96 queue_max=  8 p99=  308.9ms Q99=  206.1ms
+bounded_reject λ=60 run=2 complete=204 reject= 96 queue_max=  8 p99=  305.8ms Q99=  205.1ms
+bounded_reject λ=60 run=3 complete=203 reject= 97 queue_max=  8 p99=  343.3ms Q99=  225.5ms
+Saved queue_latency.csv, queue_depth.csv, queue_summary.csv
+	Command being timed: "python3 queue_lab.py --duration 5 --reps 3 --rates 20 60 --workers 4 --service-ms 100 --capacity 8 --out ."
+	User time (seconds): 0.99
+	System time (seconds): 0.47
+	Percent of CPU this job got: 2%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:10.09
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 16640
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 2857
+	Voluntary context switches: 9633
+	Involuntary context switches: 14
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 952
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

@@ -1,0 +1,21 @@
+{
+  "mode": "burst",
+  "file": "/home/yy/dataBootcamp/storage/day16/run-GxV84E/burst-3.bin",
+  "size_mib": 512,
+  "block_bytes": 1048576,
+  "start_epoch": 1797004253.784294,
+  "end_epoch": 1797004255.9401522,
+  "wall_s": 2.1558565430459566,
+  "user_s": 0.0,
+  "sys_s": 2.1554629999999997,
+  "throughput_mib_s": 237.4926113017742,
+  "p50_write_ms": 3.306390019133687,
+  "p99_write_ms": 17.27393496548757,
+  "max_write_ms": 35.22535599768162,
+  "wchar_delta": 536870912,
+  "write_bytes_delta": 536870912,
+  "dirty_before_kib": 24,
+  "dirty_after_kib": 442324,
+  "writeback_before_kib": 0,
+  "writeback_after_kib": 0
+}

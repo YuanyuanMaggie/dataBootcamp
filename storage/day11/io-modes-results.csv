@@ -1,0 +1,10 @@
+case,mode,file,block_bytes,status,error,hint,bytes_read,wall_ms,user_ms,sys_ms,throughput_MiBs,calls,call_p50_ms,call_p99_ms,proc_rchar,proc_read_bytes,guest_device_read_bytes
+round1_buffered_hint,buffered,buffered.bin,1048576,ok,,hint-issued-not-guaranteed,536870912,416.256,3.12,289.03,1230.01,512,0.5118,4.8631,536871344,536870912,536870912
+round1_buffered_warm,buffered,buffered.bin,1048576,ok,,none,536870912,54.72,2.008,53.182,9356.78,512,0.0711,0.3938,536871349,0,0
+round1_direct,direct,direct.bin,1048576,ok,,none,536870912,219.896,1.076,18.28,2328.38,512,0.3636,1.3127,536871351,536870912,536870912
+round2_buffered_hint,buffered,buffered.bin,1048576,ok,,hint-issued-not-guaranteed,536870912,190.445,3.032,174.311,2688.45,512,0.3584,1.1186,536871352,536870912,536870912
+round2_buffered_warm,buffered,buffered.bin,1048576,ok,,none,536870912,45.747,0.0,45.942,11191.98,512,0.0625,0.3163,536871352,0,0
+round2_direct,direct,direct.bin,1048576,ok,,none,536870912,143.34,1.683,14.051,3571.93,512,0.263,0.5561,536871352,536870912,536870912
+round3_buffered_hint,buffered,buffered.bin,1048576,ok,,hint-issued-not-guaranteed,536870912,158.434,3.17,128.654,3231.63,512,0.294,0.8991,536871352,536870912,536870912
+round3_buffered_warm,buffered,buffered.bin,1048576,ok,,none,536870912,50.301,0.612,49.917,10178.64,512,0.0537,0.4406,536871352,0,0
+round3_direct,direct,direct.bin,1048576,ok,,none,536870912,145.717,2.082,14.273,3513.66,512,0.2651,0.4961,536871352,536870912,536870912

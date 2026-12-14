@@ -1,0 +1,7 @@
+Workload                 Runs       IOPS      MiB/s  Median p99(us)  BW spread %
+seq-read-256k               3     4554.0    1138.50           411.6         36.9
+seq-read-4k                 3     4971.9      19.42           292.9          1.9
+seq-write-256k              3     4525.5    1131.37           544.8          7.7
+seq-write-4k                3     5145.3      20.10           309.2          6.2
+
+CSV saved: results/seq-2l06RA/seq-results.csv

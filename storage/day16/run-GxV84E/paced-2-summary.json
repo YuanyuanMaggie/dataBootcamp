@@ -1,0 +1,21 @@
+{
+  "mode": "paced",
+  "file": "/home/yy/dataBootcamp/storage/day16/run-GxV84E/paced-2.bin",
+  "size_mib": 512,
+  "block_bytes": 1048576,
+  "start_epoch": 1797004145.249716,
+  "end_epoch": 1797004161.2267003,
+  "wall_s": 15.976958975021262,
+  "user_s": 0.046655,
+  "sys_s": 3.719601,
+  "throughput_mib_s": 32.046148506763544,
+  "p50_write_ms": 6.65999500779435,
+  "p99_write_ms": 24.578017997555435,
+  "max_write_ms": 35.3709309711121,
+  "wchar_delta": 536870912,
+  "write_bytes_delta": 536870912,
+  "dirty_before_kib": 32,
+  "dirty_after_kib": 442236,
+  "writeback_before_kib": 0,
+  "writeback_after_kib": 0
+}

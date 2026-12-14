@@ -60,7 +60,7 @@ if __name__ == "__main__":
     parser.add_argument("--workers", type=int, required=True)
     parser.add_argument("--iterations", type=int, default=8000000)
     parser.add_argument("--repeat", type=int, default=3)
-    parser.add_argument("--output", default="process-benchmark.csv")
+    parser.add_argument("--output", default="process-benchmark-rerun.csv")
     args = parser.parse_args()
 
     rows = []

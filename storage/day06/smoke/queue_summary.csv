@@ -1,0 +1,5 @@
+run,mode,offered_rps,workers,service_target_ms,queue_capacity,generation_seconds,offered,completed,rejected,rejection_pct,completion_rps_within_window,cohort_completion_rps_including_drain,drain_finish_s,queue_mean_depth_sampled,queue_max_depth_sampled,queue_wait_p50_ms,queue_wait_p99_ms,response_p50_ms,response_p99_ms
+1,unbounded,20,4,100,0,1.0,20,20,0,0.0,18.0,19.0,1.052,0.02,1,0.16,1.27,101.99,110.02
+1,bounded_reject,20,4,100,8,1.0,20,20,0,0.0,18.0,18.98,1.054,0,0,0.18,0.33,102.46,104.92
+1,unbounded,60,4,100,0,1.0,60,60,0,0.0,36.0,37.91,1.583,9.44,20,246.85,500.76,349.1,604.24
+1,bounded_reject,60,4,100,8,1.0,60,48,12,20.0,36.0,37.19,1.291,5.17,8,181.52,204.86,281.96,306.69

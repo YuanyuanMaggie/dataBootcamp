@@ -1,0 +1,8 @@
+  File: /home/yy/dataBootcamp/storage/day14/results/qd-rAvCoi/benchmark.bin
+  Size: 1073741824	Blocks: 2097160    IO Block: 4096   regular file
+Device: 252,0	Inode: 2102926     Links: 1
+Access: (0644/-rw-r--r--)  Uid: ( 1000/      yy)   Gid: ( 1000/      yy)
+Access: 2026-12-08 16:36:22.779503023 +0000
+Modify: 2026-12-08 16:36:25.617417135 +0000
+Change: 2026-12-08 16:36:25.617417135 +0000
+ Birth: 2026-12-08 16:36:22.779503023 +0000

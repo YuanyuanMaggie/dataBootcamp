@@ -1,0 +1,30 @@
+-rw-rw-r-- 1 yy yy 64M Dec 10 15:32 dense.bin
+-rw-rw-r-- 1 yy yy 64M Dec 10 15:32 sparse.bin
+64M	dense.bin
+0	sparse.bin
+64M	dense.bin
+64M	sparse.bin
+  File: dense.bin
+  Size: 67108864  	Blocks: 131072     IO Block: 4096   regular file
+Device: 252,0	Inode: 2116535     Links: 1
+Access: (0664/-rw-rw-r--)  Uid: ( 1000/      yy)   Gid: ( 1000/      yy)
+Access: 2026-12-10 15:32:39.237044035 +0000
+Modify: 2026-12-10 15:32:39.359038568 +0000
+Change: 2026-12-10 15:32:39.359038568 +0000
+ Birth: 2026-12-10 15:32:39.237044035 +0000
+  File: sparse.bin
+  Size: 67108864  	Blocks: 0          IO Block: 4096   regular file
+Device: 252,0	Inode: 2116536     Links: 1
+Access: (0664/-rw-rw-r--)  Uid: ( 1000/      yy)   Gid: ( 1000/      yy)
+Access: 2026-12-10 15:32:39.423035700 +0000
+Modify: 2026-12-10 15:32:39.423035700 +0000
+Change: 2026-12-10 15:32:39.423035700 +0000
+ Birth: 2026-12-10 15:32:39.423035700 +0000
+Filesystem type is: ef53
+File size of dense.bin is 67108864 (16384 blocks of 4096 bytes)
+ ext:     logical_offset:        physical_offset: length:   expected: flags:
+   0:        0..   10239:   11917312..  11927551:  10240:            
+   1:    10240..   16383:   11929600..  11935743:   6144:   11927552: last,eof
+dense.bin: 2 extents found
+File size of sparse.bin is 67108864 (16384 blocks of 4096 bytes)
+sparse.bin: 0 extents found

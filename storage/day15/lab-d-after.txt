@@ -1,0 +1,17 @@
+-rw-rw-r-- 1 yy yy 64M Dec 10 15:36 sparse.bin
+12K	sparse.bin
+  File: sparse.bin
+  Size: 67108864  	Blocks: 24         IO Block: 4096   regular file
+Device: 252,0	Inode: 2116536     Links: 1
+Access: (0664/-rw-rw-r--)  Uid: ( 1000/      yy)   Gid: ( 1000/      yy)
+Access: 2026-12-10 15:36:04.960853907 +0000
+Modify: 2026-12-10 15:36:04.955854130 +0000
+Change: 2026-12-10 15:36:04.955854130 +0000
+ Birth: 2026-12-10 15:32:39.423035700 +0000
+Filesystem type is: ef53
+File size of sparse.bin is 67108864 (16384 blocks of 4096 bytes)
+ ext:     logical_offset:        physical_offset: length:   expected: flags:
+   0:        0..       0:   11935744..  11935744:      1:            
+   1:     4096..    4096:   11937792..  11937792:      1:   11939840:
+   2:     8192..    8192:   11939840..  11939840:      1:   11941888: last
+sparse.bin: 3 extents found

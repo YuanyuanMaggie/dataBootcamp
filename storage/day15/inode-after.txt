@@ -1,0 +1,2 @@
+Filesystem                         Inodes  IUsed   IFree IUse% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv 3074176 176678 2897498    6% /

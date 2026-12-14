@@ -1,0 +1,4 @@
+MODEL ONLY — NOT DEVICE MEASUREMENTS
+HDD random 4KiB: 8.187 ms, 122.1 IOPS, 0.500 MB/s
+SSD hypothetical 4KiB: 12,500 IOPS, 51.20 MB/s
+Saved: throughput-table.csv (16 rows)
