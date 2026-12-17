@@ -1,0 +1,10 @@
+test_fsync_failure_no_early_ack (test_fsync.DurabilityTests.test_fsync_failure_no_early_ack) ... ok
+test_partial_batch_and_ack_order (test_fsync.DurabilityTests.test_partial_batch_and_ack_order) ... ok
+test_same_data (test_fsync.DurabilityTests.test_same_data) ... ok
+test_second_batch_failure (test_fsync.DurabilityTests.test_second_batch_failure) ... ok
+test_short_write (test_fsync.DurabilityTests.test_short_write) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.058s
+
+OK

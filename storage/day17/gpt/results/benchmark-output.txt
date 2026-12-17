@@ -1,0 +1,33 @@
+{'mode': 'buffered', 'rep': 0, 'records': 4099, 'bytes': 16789504, 'wall_s': 0.034617174, 'user_s': 0.005188999999999999, 'sys_s': 0.029453000000000007, 'ack_records_s': 118409.43457718415, 'ack_mib_s': 462.5368538171256, 'p50_ack_ms': 0.002708, 'p99_ack_ms': 0.112121, 'timed_fsync_calls': 0, 'final_drain_ms': 8.476081, 'total_sync_wall_s': 0.043093255, 'total_sync_mib_s': 371.5597429342481, 'sha256': 'e5389e9b03927ef8b310436bfd1d0f9cbe530a7aa3aa4ca8dfaeadc2a6841316', 'verified': True, 'error': ''}
+{'mode': 'per_record', 'rep': 0, 'records': 4099, 'bytes': 16789504, 'wall_s': 6.636681436, 'user_s': 0.05047799999999998, 'sys_s': 0.34460999999999997, 'ack_records_s': 617.6279575158442, 'ack_mib_s': 2.4126092090462663, 'p50_ack_ms': 1.424326, 'p99_ack_ms': 4.771793, 'timed_fsync_calls': 4099, 'final_drain_ms': 0.0, 'total_sync_wall_s': 6.636681436, 'total_sync_mib_s': 2.4126092090462663, 'sha256': 'e5389e9b03927ef8b310436bfd1d0f9cbe530a7aa3aa4ca8dfaeadc2a6841316', 'verified': True, 'error': ''}
+{'mode': 'batch', 'rep': 0, 'records': 4099, 'bytes': 16789504, 'wall_s': 0.26896321, 'user_s': 0.0032020000000000104, 'sys_s': 0.09120299999999998, 'ack_records_s': 15240.002526739623, 'ack_mib_s': 59.53125987007665, 'p50_ack_ms': 1.679442, 'p99_ack_ms': 2.78557, 'timed_fsync_calls': 129, 'final_drain_ms': 0.0, 'total_sync_wall_s': 0.26896321, 'total_sync_mib_s': 59.53125987007665, 'sha256': 'e5389e9b03927ef8b310436bfd1d0f9cbe530a7aa3aa4ca8dfaeadc2a6841316', 'verified': True, 'error': ''}
+{'mode': 'per_record', 'rep': 1, 'records': 4099, 'bytes': 16789504, 'wall_s': 5.99651139, 'user_s': 0.02699499999999999, 'sys_s': 0.321531, 'ack_records_s': 683.5641147677367, 'ack_mib_s': 2.6701723233114714, 'p50_ack_ms': 1.37266, 'p99_ack_ms': 2.53737, 'timed_fsync_calls': 4099, 'final_drain_ms': 0.0, 'total_sync_wall_s': 5.99651139, 'total_sync_mib_s': 2.6701723233114714, 'sha256': 'e5389e9b03927ef8b310436bfd1d0f9cbe530a7aa3aa4ca8dfaeadc2a6841316', 'verified': True, 'error': ''}
+{'mode': 'batch', 'rep': 1, 'records': 4099, 'bytes': 16789504, 'wall_s': 0.249955285, 'user_s': 0.0018650000000000055, 'sys_s': 0.07758199999999993, 'ack_records_s': 16398.933113176623, 'ack_mib_s': 64.05833247334618, 'p50_ack_ms': 1.572821, 'p99_ack_ms': 2.796486, 'timed_fsync_calls': 129, 'final_drain_ms': 0.0, 'total_sync_wall_s': 0.249955285, 'total_sync_mib_s': 64.05833247334618, 'sha256': 'e5389e9b03927ef8b310436bfd1d0f9cbe530a7aa3aa4ca8dfaeadc2a6841316', 'verified': True, 'error': ''}
+{'mode': 'buffered', 'rep': 1, 'records': 4099, 'bytes': 16789504, 'wall_s': 0.055690109, 'user_s': 0.0026319999999999955, 'sys_s': 0.05305300000000013, 'ack_records_s': 73603.73455185731, 'ack_mib_s': 287.51458809319263, 'p50_ack_ms': 0.003084, 'p99_ack_ms': 0.181993, 'timed_fsync_calls': 0, 'final_drain_ms': 17.856339, 'total_sync_wall_s': 0.073546448, 'total_sync_mib_s': 217.70893340763377, 'sha256': 'e5389e9b03927ef8b310436bfd1d0f9cbe530a7aa3aa4ca8dfaeadc2a6841316', 'verified': True, 'error': ''}
+{'mode': 'batch', 'rep': 2, 'records': 4099, 'bytes': 16789504, 'wall_s': 0.29523188, 'user_s': 0.006170999999999982, 'sys_s': 0.092951, 'ack_records_s': 13884.001958054123, 'ack_mib_s': 54.23438264864892, 'p50_ack_ms': 1.76373, 'p99_ack_ms': 6.464651, 'timed_fsync_calls': 129, 'final_drain_ms': 0.0, 'total_sync_wall_s': 0.29523188, 'total_sync_mib_s': 54.23438264864892, 'sha256': 'e5389e9b03927ef8b310436bfd1d0f9cbe530a7aa3aa4ca8dfaeadc2a6841316', 'verified': True, 'error': ''}
+{'mode': 'buffered', 'rep': 2, 'records': 4099, 'bytes': 16789504, 'wall_s': 0.082206356, 'user_s': 0.006707999999999992, 'sys_s': 0.07547100000000007, 'ack_records_s': 49862.324514177475, 'ack_mib_s': 194.77470513350576, 'p50_ack_ms': 0.00325, 'p99_ack_ms': 0.204535, 'timed_fsync_calls': 0, 'final_drain_ms': 7.276455, 'total_sync_wall_s': 0.089482811, 'total_sync_mib_s': 178.9362512315354, 'sha256': 'e5389e9b03927ef8b310436bfd1d0f9cbe530a7aa3aa4ca8dfaeadc2a6841316', 'verified': True, 'error': ''}
+{'mode': 'per_record', 'rep': 2, 'records': 4099, 'bytes': 16789504, 'wall_s': 5.871891879, 'user_s': 0.029542999999999986, 'sys_s': 0.3382179999999999, 'ack_records_s': 698.0714366794627, 'ack_mib_s': 2.7268415495291514, 'p50_ack_ms': 1.362702, 'p99_ack_ms': 2.581286, 'timed_fsync_calls': 4099, 'final_drain_ms': 0.0, 'total_sync_wall_s': 5.871891879, 'total_sync_mib_s': 2.7268415495291514, 'sha256': 'e5389e9b03927ef8b310436bfd1d0f9cbe530a7aa3aa4ca8dfaeadc2a6841316', 'verified': True, 'error': ''}
+Results directory: /home/yy/dataBootcamp/storage/day17/gpt/results/run-ke5l5wi5
+	Command being timed: "python3 fsync_benchmark.py"
+	User time (seconds): 0.34
+	System time (seconds): 1.55
+	Percent of CPU this job got: 9%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:19.87
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 49408
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 10450
+	Voluntary context switches: 25550
+	Involuntary context switches: 9
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 298520
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

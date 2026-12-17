@@ -1,0 +1,19 @@
+date_utc: 2026-12-17T15:01:33+00:00
+python: 3.12.3 (/usr/bin/python3)
+platform: Linux-6.8.0-149-generic-aarch64-with-glibc2.39
+uname: Linux yy 6.8.0-149-generic #149-Ubuntu SMP PREEMPT_DYNAMIC Fri Oct 23 13:37:55 UTC 2026 aarch64 aarch64
+cpu_count: 4
+git_head: 3f87b9d
+git_status_minikv:
+?? storage/minikv/
+tmpdir: /tmp
+tmpdir_filesystem:
+TARGET SOURCE                            FSTYPE OPTIONS
+/      /dev/mapper/ubuntu--vg-ubuntu--lv ext4   rw,relatime
+source_sha256:
+  7a1b74956af5c38de3612c222df2818e97dde9b6923db482dc5b86b0b4cb67ba  minikv/log.py
+  b12180d42464772298b68e890dc73c698b3085ce105532059537278219c6dae4  minikv/recovery.py
+  5ccd925a584b89fb68628ebf46bd4704a322f273842888d4a8b19cdcfe848ee6  minikv/tests/test_log.py
+  762b777a276b2f64610dab7f7aae9df6a9ca8832fd9f6a7f7865ffb788329306  minikv/tests/test_recovery.py
+  9a61d74d551e35d07cff7f9554caf3ae3ca550a0fb9d04dae4911fe948543414  minikv/tests/crash_child.py
+  ace5ffba4460f192cc79e669f777600bef483fcd79988883a461b856f6216a02  minikv/run_day20_tests.py

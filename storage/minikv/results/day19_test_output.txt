@@ -1,0 +1,46 @@
+# Day 19 WAL correctness test run
+date_utc: 2026-12-16T15:14:55Z
+python: Python 3.12.3
+kernel: Linux 6.8.0-149-generic aarch64
+git_head: 3f87b9d (working tree has uncommitted Day 19 files)
+tmpdir: /tmp (default)
+command: PYTHONDONTWRITEBYTECODE=1 python3 -W error::ResourceWarning -m unittest -v minikv.tests.test_log
+----- raw output -----
+test_empty_file_yields_nothing (minikv.tests.test_log.Test01EmptyLog.test_empty_file_yields_nothing) ... ok
+test_put_and_delete (minikv.tests.test_log.Test02RoundTrip.test_put_and_delete) ... ok
+test_repeated_updates_and_delete_in_order (minikv.tests.test_log.Test03OrderPreserved.test_repeated_updates_and_delete_in_order) ... ok
+test_empty_put_value_and_all_byte_values (minikv.tests.test_log.Test04EmptyValueAndBinary.test_empty_put_value_and_all_byte_values) ... ok
+test_writer_rejects_invalid_inputs_without_writing (minikv.tests.test_log.Test04EmptyValueAndBinary.test_writer_rejects_invalid_inputs_without_writing) ... ok
+test_partial_header_after_valid_record (minikv.tests.test_log.Test05PartialHeader.test_partial_header_after_valid_record) ... ok
+test_yields_valid_prefix_before_raising (minikv.tests.test_log.Test05PartialHeader.test_yields_valid_prefix_before_raising) ... ok
+test_header_only (minikv.tests.test_log.Test06PartialPayload.test_header_only) ... ok
+test_truncated_payload (minikv.tests.test_log.Test06PartialPayload.test_truncated_payload) ... ok
+test_every_single_bit_flip_in_payload_is_detected (minikv.tests.test_log.Test07BitFlip.test_every_single_bit_flip_in_payload_is_detected) ... ok
+test_single_bit_flip_in_payload_of_second_record (minikv.tests.test_log.Test07BitFlip.test_single_bit_flip_in_payload_of_second_record) ... ok
+test_huge_length (minikv.tests.test_log.Test08PayloadLengthBounds.test_huge_length) ... ok
+test_max_payload_is_accepted (minikv.tests.test_log.Test08PayloadLengthBounds.test_max_payload_is_accepted) ... ok
+test_oversized_length (minikv.tests.test_log.Test08PayloadLengthBounds.test_oversized_length) ... ok
+test_undersized_length (minikv.tests.test_log.Test08PayloadLengthBounds.test_undersized_length) ... ok
+test_delete_with_value (minikv.tests.test_log.Test09InvalidFieldsWithValidCrc.test_delete_with_value) ... ok
+test_empty_key (minikv.tests.test_log.Test09InvalidFieldsWithValidCrc.test_empty_key) ... ok
+test_length_overflow_values (minikv.tests.test_log.Test09InvalidFieldsWithValidCrc.test_length_overflow_values) ... ok
+test_lengths_exceed_payload (minikv.tests.test_log.Test09InvalidFieldsWithValidCrc.test_lengths_exceed_payload) ... ok
+test_lengths_shorter_than_payload (minikv.tests.test_log.Test09InvalidFieldsWithValidCrc.test_lengths_shorter_than_payload) ... ok
+test_offset_points_at_bad_record (minikv.tests.test_log.Test09InvalidFieldsWithValidCrc.test_offset_points_at_bad_record) ... ok
+test_op_zero (minikv.tests.test_log.Test09InvalidFieldsWithValidCrc.test_op_zero) ... ok
+test_unknown_op (minikv.tests.test_log.Test09InvalidFieldsWithValidCrc.test_unknown_op) ... ok
+test_unknown_version (minikv.tests.test_log.Test09InvalidFieldsWithValidCrc.test_unknown_version) ... ok
+test_flush_failure_propagates_and_skips_fsync (minikv.tests.test_log.Test10ShortWriteAndSyncFailure.test_flush_failure_propagates_and_skips_fsync) ... ok
+test_fsync_failure_propagates (minikv.tests.test_log.Test10ShortWriteAndSyncFailure.test_fsync_failure_propagates) ... ok
+test_no_progress_write_raises_and_leaves_detectable_tail (minikv.tests.test_log.Test10ShortWriteAndSyncFailure.test_no_progress_write_raises_and_leaves_detectable_tail) ... ok
+test_short_writes_are_completed (minikv.tests.test_log.Test10ShortWriteAndSyncFailure.test_short_writes_are_completed) ... ok
+test_sync_calls_flush_then_fsync (minikv.tests.test_log.Test10ShortWriteAndSyncFailure.test_sync_calls_flush_then_fsync) ... ok
+test_underlying_write_error_propagates (minikv.tests.test_log.Test10ShortWriteAndSyncFailure.test_underlying_write_error_propagates) ... ok
+test_in_memory_reader_matches (minikv.tests.test_log.Test11CloseAndReopen.test_in_memory_reader_matches) ... ok
+test_reopen_reads_exact_records_and_appends_after (minikv.tests.test_log.Test11CloseAndReopen.test_reopen_reads_exact_records_and_appends_after) ... ok
+
+----------------------------------------------------------------------
+Ran 32 tests in 0.100s
+
+OK
+----- exit_code: 0 -----

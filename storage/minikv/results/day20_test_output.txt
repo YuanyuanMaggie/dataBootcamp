@@ -1,0 +1,91 @@
+# Day 20 recovery test run
+date_utc: 2026-12-17T15:01:33+00:00
+python: 3.12.3 (/usr/bin/python3)
+platform: Linux-6.8.0-149-generic-aarch64-with-glibc2.39
+uname: Linux yy 6.8.0-149-generic #149-Ubuntu SMP PREEMPT_DYNAMIC Fri Oct 23 13:37:55 UTC 2026 aarch64 aarch64
+cpu_count: 4
+git_head: 3f87b9d
+git_status_minikv:
+?? storage/minikv/
+tmpdir: /tmp
+tmpdir_filesystem:
+TARGET SOURCE                            FSTYPE OPTIONS
+/      /dev/mapper/ubuntu--vg-ubuntu--lv ext4   rw,relatime
+source_sha256:
+  7a1b74956af5c38de3612c222df2818e97dde9b6923db482dc5b86b0b4cb67ba  minikv/log.py
+  b12180d42464772298b68e890dc73c698b3085ce105532059537278219c6dae4  minikv/recovery.py
+  5ccd925a584b89fb68628ebf46bd4704a322f273842888d4a8b19cdcfe848ee6  minikv/tests/test_log.py
+  762b777a276b2f64610dab7f7aae9df6a9ca8832fd9f6a7f7865ffb788329306  minikv/tests/test_recovery.py
+  9a61d74d551e35d07cff7f9554caf3ae3ca550a0fb9d04dae4911fe948543414  minikv/tests/crash_child.py
+  ace5ffba4460f192cc79e669f777600bef483fcd79988883a461b856f6216a02  minikv/run_day20_tests.py
+===== suite: day19_regression =====
+command (cwd=storage/): PYTHONDONTWRITEBYTECODE=1 python3 -W error::ResourceWarning -m unittest -v minikv.tests.test_log
+----- raw output -----
+test_empty_file_yields_nothing (minikv.tests.test_log.Test01EmptyLog.test_empty_file_yields_nothing) ... ok
+test_put_and_delete (minikv.tests.test_log.Test02RoundTrip.test_put_and_delete) ... ok
+test_repeated_updates_and_delete_in_order (minikv.tests.test_log.Test03OrderPreserved.test_repeated_updates_and_delete_in_order) ... ok
+test_empty_put_value_and_all_byte_values (minikv.tests.test_log.Test04EmptyValueAndBinary.test_empty_put_value_and_all_byte_values) ... ok
+test_writer_rejects_invalid_inputs_without_writing (minikv.tests.test_log.Test04EmptyValueAndBinary.test_writer_rejects_invalid_inputs_without_writing) ... ok
+test_partial_header_after_valid_record (minikv.tests.test_log.Test05PartialHeader.test_partial_header_after_valid_record) ... ok
+test_yields_valid_prefix_before_raising (minikv.tests.test_log.Test05PartialHeader.test_yields_valid_prefix_before_raising) ... ok
+test_header_only (minikv.tests.test_log.Test06PartialPayload.test_header_only) ... ok
+test_truncated_payload (minikv.tests.test_log.Test06PartialPayload.test_truncated_payload) ... ok
+test_every_single_bit_flip_in_payload_is_detected (minikv.tests.test_log.Test07BitFlip.test_every_single_bit_flip_in_payload_is_detected) ... ok
+test_single_bit_flip_in_payload_of_second_record (minikv.tests.test_log.Test07BitFlip.test_single_bit_flip_in_payload_of_second_record) ... ok
+test_huge_length (minikv.tests.test_log.Test08PayloadLengthBounds.test_huge_length) ... ok
+test_max_payload_is_accepted (minikv.tests.test_log.Test08PayloadLengthBounds.test_max_payload_is_accepted) ... ok
+test_oversized_length (minikv.tests.test_log.Test08PayloadLengthBounds.test_oversized_length) ... ok
+test_undersized_length (minikv.tests.test_log.Test08PayloadLengthBounds.test_undersized_length) ... ok
+test_delete_with_value (minikv.tests.test_log.Test09InvalidFieldsWithValidCrc.test_delete_with_value) ... ok
+test_empty_key (minikv.tests.test_log.Test09InvalidFieldsWithValidCrc.test_empty_key) ... ok
+test_length_overflow_values (minikv.tests.test_log.Test09InvalidFieldsWithValidCrc.test_length_overflow_values) ... ok
+test_lengths_exceed_payload (minikv.tests.test_log.Test09InvalidFieldsWithValidCrc.test_lengths_exceed_payload) ... ok
+test_lengths_shorter_than_payload (minikv.tests.test_log.Test09InvalidFieldsWithValidCrc.test_lengths_shorter_than_payload) ... ok
+test_offset_points_at_bad_record (minikv.tests.test_log.Test09InvalidFieldsWithValidCrc.test_offset_points_at_bad_record) ... ok
+test_op_zero (minikv.tests.test_log.Test09InvalidFieldsWithValidCrc.test_op_zero) ... ok
+test_unknown_op (minikv.tests.test_log.Test09InvalidFieldsWithValidCrc.test_unknown_op) ... ok
+test_unknown_version (minikv.tests.test_log.Test09InvalidFieldsWithValidCrc.test_unknown_version) ... ok
+test_flush_failure_propagates_and_skips_fsync (minikv.tests.test_log.Test10ShortWriteAndSyncFailure.test_flush_failure_propagates_and_skips_fsync) ... ok
+test_fsync_failure_propagates (minikv.tests.test_log.Test10ShortWriteAndSyncFailure.test_fsync_failure_propagates) ... ok
+test_no_progress_write_raises_and_leaves_detectable_tail (minikv.tests.test_log.Test10ShortWriteAndSyncFailure.test_no_progress_write_raises_and_leaves_detectable_tail) ... ok
+test_short_writes_are_completed (minikv.tests.test_log.Test10ShortWriteAndSyncFailure.test_short_writes_are_completed) ... ok
+test_sync_calls_flush_then_fsync (minikv.tests.test_log.Test10ShortWriteAndSyncFailure.test_sync_calls_flush_then_fsync) ... ok
+test_underlying_write_error_propagates (minikv.tests.test_log.Test10ShortWriteAndSyncFailure.test_underlying_write_error_propagates) ... ok
+test_in_memory_reader_matches (minikv.tests.test_log.Test11CloseAndReopen.test_in_memory_reader_matches) ... ok
+test_reopen_reads_exact_records_and_appends_after (minikv.tests.test_log.Test11CloseAndReopen.test_reopen_reads_exact_records_and_appends_after) ... ok
+
+----------------------------------------------------------------------
+Ran 32 tests in 0.108s
+
+OK
+----- exit_code: 0 -----
+===== suite: day20_recovery =====
+command (cwd=storage/): PYTHONDONTWRITEBYTECODE=1 python3 -W error::ResourceWarning -m unittest -v minikv.tests.test_recovery
+----- raw output -----
+test_acked_offset_must_be_boundary_and_within_file (minikv.tests.test_recovery.Test20aHealthyControl.test_acked_offset_must_be_boundary_and_within_file) ... ok
+test_complete_final_record_loss_is_invisible_without_ack (minikv.tests.test_recovery.Test20aHealthyControl.test_complete_final_record_loss_is_invisible_without_ack) ... ok
+test_empty_wal_is_healthy (minikv.tests.test_recovery.Test20aHealthyControl.test_empty_wal_is_healthy) ... ok
+test_strict_replay_matches_reference (minikv.tests.test_recovery.Test20aHealthyControl.test_strict_replay_matches_reference) ... ok
+test_ack_gate_rejects (minikv.tests.test_recovery.Test20bTruncatedTail.test_ack_gate_rejects) ... ok
+test_partial_header_tail (minikv.tests.test_recovery.Test20bTruncatedTail.test_partial_header_tail) ... ok
+test_partial_payload_tail (minikv.tests.test_recovery.Test20bTruncatedTail.test_partial_payload_tail) ... ok
+test_middle_corruption_fails_in_both_modes (minikv.tests.test_recovery.Test20cMiddlePayloadBitFlip.test_middle_corruption_fails_in_both_modes) ... ok
+test_complete_final_frame_crc_error_is_not_a_torn_tail (minikv.tests.test_recovery.Test20dFinalFrameCrc.test_complete_final_frame_crc_error_is_not_a_torn_tail) ... ok
+test_acked_operations_survive_sigkill (minikv.tests.test_recovery.Test20eAbruptProcessExit.test_acked_operations_survive_sigkill) ... ok
+test_missing_file_fails (minikv.tests.test_recovery.Test20fStrictSemanticAndIoErrors.test_missing_file_fails) ... ok
+test_read_io_error_fails (minikv.tests.test_recovery.Test20fStrictSemanticAndIoErrors.test_read_io_error_fails) ... ok
+test_unclassified_parser_error_fails_closed (minikv.tests.test_recovery.Test20fStrictSemanticAndIoErrors.test_unclassified_parser_error_fails_closed) ... ok
+test_valid_crc_semantic_error_at_tail_fails_both_modes (minikv.tests.test_recovery.Test20fStrictSemanticAndIoErrors.test_valid_crc_semantic_error_at_tail_fails_both_modes) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.054s
+
+OK
+----- exit_code: 0 -----
+===== recovery reports (synthetic temp WALs) =====
+healthy: mode=strict acked_offset=None status=healthy replay_count=5 last_good_offset=134 file_size=134 error_offset=None error_type=None append_allowed=True state_keys=[b'frs01/ckpt', b'k2'] elapsed_s=0.000040
+truncated_tail: mode=strict acked_offset=None status=failed replay_count=4 last_good_offset=112 file_size=124 error_offset=112 error_type=partial_payload append_allowed=False state_keys=None elapsed_s=0.000025
+truncated_tail: mode=tail_inspect acked_offset=112 status=recovered_prefix replay_count=4 last_good_offset=112 file_size=124 error_offset=112 error_type=partial_payload append_allowed=False state_keys=[b'frs01/ckpt'] elapsed_s=0.000028
+truncated_tail_acked_record_lost: mode=tail_inspect acked_offset=134 status=failed replay_count=0 last_good_offset=0 file_size=124 error_offset=124 error_type=shorter_than_ack append_allowed=False state_keys=None elapsed_s=0.000008
+middle_bit_flip: mode=tail_inspect acked_offset=0 status=failed replay_count=2 last_good_offset=57 file_size=134 error_offset=57 error_type=crc_mismatch append_allowed=False state_keys=None elapsed_s=0.000020
+final_frame_crc: mode=tail_inspect acked_offset=112 status=failed replay_count=4 last_good_offset=112 file_size=134 error_offset=112 error_type=crc_mismatch append_allowed=False state_keys=None elapsed_s=0.000019
